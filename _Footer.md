@@ -1,0 +1,1 @@
+Test of the footer inside the page
